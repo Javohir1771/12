@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+.swiper {
+  width: 500px;
+  height: 450px;
+  position: relative;
+  border-radius: 15px;
+}
+
+.swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+.swiper-slide img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+  nav {
+    display: flex;
+    align-items: center;
+  }
+  ul {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+  }
+  ul li a {
+    color: black;
+    font-size: 20px;
+  }
+  ul button {
+    padding: 10px 15px;
+    background-color: black;
+    color: white;
+    border-radius: 13px;
+  }
+  .cent {
+    display: flex;
+    margin-top: 30px;
+    justify-content: center;
+    gap: 80px;
+  }
+  .one {
+    color: white;
+    font-size: 35px;
+  }
+  .onee {
+    color: white;
+  }
+  .left {
+    margin-top: 80px;
+  }
+  .left p {
+    width: 30%;
+    font-size: 18px;
+    margin-top: 30px;
+  }
+  .two {
+    margin-top: 20px;
+  }
+  .big {
+    margin: auto;
+  }
+  .three {
+    color: white;
+    margin-top: 20px;
+    font-size: 30px;
+  }
+  .logo {
+    display: flex;
+    margin-top: 30px;
+    gap: 20px;
+  }
+  .big {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+  }
